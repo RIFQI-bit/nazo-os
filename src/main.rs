@@ -10,7 +10,7 @@ use uefi::proto::console::text::{Color, Key};
 fn main() -> Status {
     uefi::helpers::init().unwrap();
     init_console();
-    uefi::println!("Hello from nazo-os!");
+    uefi::println!("Hello dari OS nya Rifqi!");
     uefi::println!("UEFI bootloader berhasil dijalankan.");
 
     let mut buf = [0u8; 64];
