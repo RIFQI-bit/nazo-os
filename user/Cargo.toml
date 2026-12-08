@@ -1,0 +1,19 @@
+[package]
+name = "user"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "user"
+path = "src/lib.rs"
+
+[[bin]]
+name = "init"
+path = "src/bin/init.rs"
+
+[[bin]]
+name = "sh"
+path = "src/bin/sh.rs"
+
+[dependencies]
+shared = { path = "../shared" }

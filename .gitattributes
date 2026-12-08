@@ -1,0 +1,5 @@
+# Jaga skrip shell tetap bisa dipakai lintas platform.
+* text=auto
+*.sh text eol=lf
+*.ps1 text eol=crlf
+*.ld text eol=lf

@@ -1,14 +1,15 @@
-[package]
-name = "nazo-os"
-version = "0.1.0"
-edition = "2021"
+[workspace]
+resolver = "2"
+members = ["shared", "kernel", "user"]
+default-members = ["shared"]
 
-# OS bare-metal tidak memiliki stack unwinding, jadi panic harus langsung abort.
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+# Bare metal tidak punya unwinder, jadi panic harus langsung abort.
 [profile.dev]
 panic = "abort"
 
 [profile.release]
 panic = "abort"
-
-[dependencies]
-uefi = "0.41.0"
