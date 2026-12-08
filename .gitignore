@@ -2,5 +2,5 @@
 result
 /target/
 /esp/
-.envrc
-flake.*
+/.cache/
+/docs/.scratchpad/

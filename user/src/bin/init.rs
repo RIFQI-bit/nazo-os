@@ -1,0 +1,8 @@
+#![no_std]
+#![no_main]
+
+user::entry!(main);
+
+fn main() {
+    user::println!("hello from init");
+}
