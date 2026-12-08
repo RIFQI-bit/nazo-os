@@ -10,7 +10,7 @@ use uefi::proto::console::text::{Color, Key};
 fn main() -> Status {
     uefi::helpers::init().unwrap();
     init_console();
-    uefi::println!("Hello dari OS nya Rifqi!");
+    uefi::println!("Hello from nazo-os!");
     uefi::println!("UEFI bootloader berhasil dijalankan.");
 
     let mut buf = [0u8; 64];
@@ -20,7 +20,11 @@ fn main() -> Status {
     let len = read_line(&mut buf);
 
     if let Ok(input) = core::str::from_utf8(&buf[..len]) {
-        uefi::println!("Kamu mengetik: {}", input);
+        match input {
+            "help" => uefi::println!("Perintah tersedia: help, halo"),
+            "halo" => uefi::println!("Halo juga! Selamat datang di nazo-os."),
+            _ => uefi::println!("Kamu mengetik: {}", input),
+        }
     }
 
     // Tahan 5 detik agar pesan terbaca sebelum selesai.
